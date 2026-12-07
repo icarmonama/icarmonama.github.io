@@ -1,0 +1,68 @@
+[
+  {
+    "name": "home-fire",
+    "file": "home-fire.png",
+    "width": 942,
+    "height": 2048
+  },
+  {
+    "name": "history",
+    "file": "history.jpg",
+    "width": 1083,
+    "height": 2048
+  },
+  {
+    "name": "home-ash",
+    "file": "home-ash.png",
+    "width": 942,
+    "height": 2048
+  },
+  {
+    "name": "achievements-locked",
+    "file": "achievements-locked.png",
+    "width": 942,
+    "height": 2048
+  },
+  {
+    "name": "achievements-fire",
+    "file": "achievements-fire.png",
+    "width": 942,
+    "height": 2048
+  },
+  {
+    "name": "home-frozen",
+    "file": "home-frozen.png",
+    "width": 942,
+    "height": 2048
+  },
+  {
+    "name": "history-detail",
+    "file": "history-detail.png",
+    "width": 942,
+    "height": 2048
+  },
+  {
+    "name": "alarm",
+    "file": "alarm.png",
+    "width": 942,
+    "height": 2048
+  },
+  {
+    "name": "choose-card",
+    "file": "choose-card.png",
+    "width": 942,
+    "height": 2048
+  },
+  {
+    "name": "camera-challenge",
+    "file": "camera-challenge.png",
+    "width": 942,
+    "height": 2048
+  },
+  {
+    "name": "challenge-result",
+    "file": "challenge-result.png",
+    "width": 942,
+    "height": 2048
+  }
+]

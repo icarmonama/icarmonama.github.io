@@ -1,0 +1,23 @@
+ABRIR EL PORTFOLIO EN TU ORDENADOR
+
+1. Extrae TODO el ZIP a una carpeta.
+2. Necesitas Python 3 (https://www.python.org/downloads/).
+3. En Windows abre START-WINDOWS.bat.
+   En Mac/Linux ejecuta START-MAC-LINUX.command.
+   Si el sistema no permite abrir el lanzador, abre una terminal en esta
+   carpeta y ejecuta: python3 run_portfolio.py
+   En Windows: py -3 run_portfolio.py
+4. El navegador abrira el portfolio automaticamente.
+   Deja la ventana de terminal abierta mientras juegas.
+
+No abras el HTML de Godot haciendo doble clic: el navegador impide cargar
+sus archivos locales y muestra "Failed to fetch". El lanzador abre un
+servidor accesible solo desde tu ordenador y evita ese bloqueo.
+
+Cuando la web este publicada, bastara con su enlace: no se necesitara Python.
+
+JUEGO DE CARTAS
+Memory Canvas incluye ahora scripts clasicos sin modulos. Puedes abrir
+demos/memory-canvas/html/canvasgame.html desde la carpeta extraida.
+Si tu navegador bloquea tambien scripts locales o almacenamiento, usa
+el lanzador anterior.

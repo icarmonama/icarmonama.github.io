@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Braç robòtic - Pràctica 2</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Braç robòtic</h1>
+    <p>Informàtica Gràfica · Pràctica 2 · Iker Carmona · u6105302</p>
+    <p>Objectiu: agafar un cub amb el braç robòtic i llançar-lo.</p>
+  </header>
+  <main>
+    <div class="visor">
+      <canvas id="escena"></canvas>
+      <div class="aviso">Clica a l'escena per moure la càmera amb el ratolí (ESC per sortir)</div>
+    </div>
+    <aside>
+      <h2>Animació</h2>
+      <p id="estat">Preparant...</p>
+      <div class="buttons">
+        <button id="play">Pausar</button>
+        <button id="reset">Reiniciar</button>
+      </div>
+      <label class="check"><input type="checkbox" id="repetir" checked> Repetir l'animació</label>
+
+      <h2>Articulacions</h2>
+      <p class="ajuda">Pots moure cada articulació manualment.</p>
+      <div id="articulacions"></div>
+
+      <h2>Visualització</h2>
+      <div class="buttons" id="modes">
+        <button data-mode="0" class="actiu">Sòlid</button>
+        <button data-mode="1">Wireframe</button>
+        <button data-mode="2">Normals</button>
+      </div>
+      <h2>Tecles</h2>
+      <p class="ajuda">Espai: pausa · R: reinicia<br>1–5: tria articulació · ↑/↓: mou-la<br>WASD: caminar · Ratolí: mirar<br>Z / X / C: canviar visualització</p>
+    </aside>
+  </main>
+  <div id="error" hidden></div>
+  <script src="js/gl-matrix-local.js"></script>
+  <!-- glMatrix oficial quan hi ha connexió; si no, s’utilitza la versió local. -->
+  <script src="https://cdn.jsdelivr.net/npm/gl-matrix@3.4.3/gl-matrix-min.js"></script>
+  <script src="js/geometry.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Snake Rift</title>
+  <!-- Iker Carmona Mata | u6105302 -->
+  <style>
+    body { background:#050805; color:#e1ffe0; font-family:Arial,sans-serif; text-align:center; margin:25px 10px; }
+    h1 { color:#80ff50; margin-bottom:5px; }
+    p { color:#a7cfa3; }
+    #datos { margin:15px; font-size:19px; }
+    canvas { width:100%; max-width:720px; height:auto; background:#071008; border:2px solid #326e35; }
+    button { margin:15px; padding:10px 20px; background:#80ff50; color:#081008; border:0; border-radius:4px; cursor:pointer; }
+    #mensaje { min-height:24px; color:#a3ff79; }
+    .ayuda { font-size:14px; line-height:1.6; }
+    footer { font-size:12px; margin-top:20px; color:#6a996a; }
+  </style>
+
+  <!-- Shaders GLSL ES 3.0: posición y color de cada vértice -->
+  <script id="vertexShader" type="x-shader/x-vertex">#version 300 es
+    in vec2 posicion;
+    in vec3 color;
+    uniform float tamanoPunto;
+    out vec3 colorOut;
+    void main() {
+      gl_Position = vec4(posicion, 0.0, 1.0);
+      gl_PointSize = tamanoPunto;
+      colorOut = color;
+    }
+  </script>
+  <script id="fragmentShader" type="x-shader/x-fragment">#version 300 es
+    precision mediump float;
+    in vec3 colorOut;
+    uniform float brillo;
+    out vec4 pixel;
+    void main() {
+      pixel = vec4(min(colorOut * brillo, vec3(1.0)), 1.0);
+    }
+  </script>
+</head>
+<body>
+  <h1>SNAKE: RIFT</h1>
+  <p>Come, crece y crea portales para sobrevivir.</p>
+  <div id="datos">Puntos: <b id="puntos">0</b> · Energía: <b id="energia">0/4</b></div>
+  <canvas id="canvas" width="720" height="540">Tu navegador no soporta canvas.</canvas>
+  <div id="mensaje">Pulsa Jugar para empezar.</div>
+  <button id="jugar">Jugar / Reiniciar</button>
+  <p class="ayuda">
+    Flechas o WASD: mover · P: pausa · Clic: colocar portales · Esc: cancelar<br>
+    Cada comida da 10 puntos y 1 energía. Dos portales cuestan 2 de energía.<br>
+    Los portales duran hasta que colocas otros dos. Las paredes y la cola te matan.
+  </p>
+  <footer>Iker Carmona Mata · u6105302 · Informàtica Gràfica · WebGL2</footer>
+  <script src="snakeRift.js"></script>
+</body>
+</html>
